@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Accessibility Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI Accessibility Tool</h1>
+    <p>Empowering accessibility with AI-powered speech, text, and image processing tools.</p>
+  </header>
+
+  <main class="container">
+    <div class="grid-container">
+      <!-- Speech-to-Text -->
+      <section>
+        <h2>🎤 Speech to Text</h2>
+        <button id="recordBtn" class="btn-primary">Start Recording</button>
+        <button id="stopBtn" class="btn-secondary" style="margin-left: 10px; display:none;">Stop Recording</button>
+        <p id="transcript" class="output"></p>
+      </section>
+
+      <!-- Text-to-Speech -->
+      <section>
+        <h2>🔊 Text to Speech</h2>
+        <textarea id="ttsInput" placeholder="Type something..." class="input-field"></textarea>
+        <button id="speakBtn" class="btn-secondary">Speak</button>
+      </section>
+
+      <!-- Image-to-Audio -->
+      <section>
+        <h2>🖼️ Image to Audio Description</h2>
+        <input type="file" id="imageUpload" class="file-input" />
+        <button id="sendImage" class="btn-primary">Upload Image</button>
+        <p id="imageResponse" class="output"></p>
+      </section>
+
+      <!-- Placeholder for 4th box -->
+      <section>
+        <h2>🔧 Additional Feature</h2>
+        <p>Coming soon...</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
